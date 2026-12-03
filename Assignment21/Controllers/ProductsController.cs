@@ -1,9 +1,12 @@
 ﻿using Assignment21.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Assignment21.Controllers
 {
+//    [Authorize] // only authorized can access 
+//    [AllowAnonymous] // unAuthorized can access // default
     public class ProductsController : Controller
     {
         #region Done

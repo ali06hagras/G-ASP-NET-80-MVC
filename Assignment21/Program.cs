@@ -1,3 +1,5 @@
+using Assignment21.Middleware;
+
 namespace Assignment21
 {
     public class Program
@@ -14,6 +16,21 @@ namespace Assignment21
             //builder.Services.AddRazorPages(); // for razor pages
 
             var app = builder.Build();
+
+            #region Done
+            //app.Use(
+            //        async (context , next) => 
+            //        {
+            //            Console.WriteLine("Welcome");
+            //            await next.Invoke(context);
+            //            Console.WriteLine("Bye");
+            //        }
+            //    );
+
+            //app.UseMiddleware(typeof(RequestTimingMiddleware));
+            //app.UseMiddleware<RequestTimingMiddleware>();
+            //app.Map("/ahmed", )
+            #endregion
 
             // Configure the HTTP request pipeline.
             if (!app.Environment.IsDevelopment())
