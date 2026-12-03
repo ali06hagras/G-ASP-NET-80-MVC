@@ -8,6 +8,10 @@ namespace Assignment21
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+            //builder.Services.AddControllers(); //with api 
+            //builder.Services.AddMvc(); //without views 
+            //builder.Services.AddMvcCore(); // add everything (heavy)
+            //builder.Services.AddRazorPages(); // for razor pages
 
             var app = builder.Build();
 
@@ -22,6 +26,7 @@ namespace Assignment21
             app.UseHttpsRedirection();
             app.UseRouting();
 
+            //app.UseAuthentication(); // ask who are you ?
             app.UseAuthorization();
 
             app.MapStaticAssets();
