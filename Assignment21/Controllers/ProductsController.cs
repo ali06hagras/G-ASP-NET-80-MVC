@@ -35,8 +35,17 @@ namespace Assignment21.Controllers
         //{
         //    return Content("<h2>Hello Content</h2>","text/html");
         //}
+
+        //public ViewResult Index()
+        //{
+        //    return View(); // InvalidOperationException: The view 'Index' was not found. The following locations were searched: /Views/Products/Index.cshtml
+        //                   //                                                                                                   /Views/Shared/Index.cshtml
+        //}
         #endregion
 
-
+        public ViewResult Index()
+        {
+            return View(); // after creating view the page become reachable
+        }
     }
 }
